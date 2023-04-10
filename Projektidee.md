@@ -1,6 +1,6 @@
 <br>
 
-Bei der App "Unimon" handelt es sich um eine sogenannte Tamagotchi-App, in der es darum geht ein virtuelles Haustier zu pflegen. Das Unimon kann gefüttert und gewaschen werden, sowie andere Unimon treffen und Erfahrung sammeln, um seinen Abschluss zu schaffen.
+Bei der App "Unimon" handelt es sich um eine sogenannte Tamagotchi-App, in der es darum geht ein virtuelles Haustier zu pflegen. Das Unimon kann gefüttert und gewaschen werden, sowie andere Unimon treffen und Erfahrung sammeln, um neue Level zu erreichen.
 
 Für die Interaktion mit Unimon anderer Nutzer müssen sich die User in der Nähe voneinander befinden, um eine Verbindung zu ermöglichen.
 
