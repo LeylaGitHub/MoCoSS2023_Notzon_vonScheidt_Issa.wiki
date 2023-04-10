@@ -1,6 +1,6 @@
 
 <br/>
-Die App "Unimon" wurde als Projekt für das Fach "Mobile Computing" Sommersemester 2023 des Studiengangs Medieninformatik Bachelor entwickelt von:
+Die App "Unimon" wurde als Projekt für das Fach "Mobile Computing" im Sommersemester 2023 des Studiengangs Medieninformatik Bachelor entwickelt von:
 <br/><br/>
 
 | Name | Github-Nutzername | Matrikelnummer |
