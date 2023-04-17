@@ -2,7 +2,12 @@
 <br>
 Bei der App "Unimon" handelt es sich um eine sogenannte Tamagotchi-App, in der es darum geht ein virtuelles Haustier zu pflegen. Das Unimon kann gefüttert und gewaschen werden, sowie andere Unimon treffen und Erfahrung sammeln, um neue Level zu erreichen.
 
-Das Unimon besitzt vier Bedürfnisse, die es zu erfüllen gilt um es glücklich und am Leben zu halten. Dabei handelt es sich um Spaß, Hunger, Hygiene und Schlaf.
+Das Unimon besitzt vier Bedürfnisse, die es zu erfüllen gilt um es glücklich und am Leben zu halten. Dabei handelt es sich um Spaß, Hunger, Körperliches Wohlbefinden und Schlaf, die alle durch verschiedene Aktionen erfüllt werden können.
+
+* Spaß: Freunde treffen, lernen/Erfahrung sammeln, sinkt wenn zu lange nicht am Standort TH gewesen
+* Hunger: Mensa-Event
+* Körperliches Wohlbefinden: 
+* Schlaf: bei Müdigkeit das Licht ausschalten, damit das Unimon schlafen kann
 
 Durch die Verwendung von GPS und Standortermittlung können die Unimon zweier User, die sich in unmittelbarer Nähe von einander befinden, sich treffen und Geschenke austauschen.
 
