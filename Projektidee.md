@@ -2,22 +2,21 @@
 <br>
 Bei der App "Unimon" handelt es sich um eine sogenannte Tamagotchi-App, in der es darum geht ein virtuelles Haustier zu pflegen. Das Unimon kann gefüttert und gewaschen werden, sowie andere Unimon treffen und Erfahrung sammeln, um neue Level zu erreichen.
 
-Das Unimon besitzt vier Bedürfnisse, die es zu erfüllen gilt um es glücklich und am Leben zu halten. Dabei handelt es sich um Spaß, Hunger, Körperliches Wohlbefinden und Schlaf, die alle durch verschiedene Aktionen erfüllt werden können.
+Das Unimon besitzt vier Bedürfnisse, die es zu erfüllen gilt um es glücklich und am Leben zu halten. Dabei handelt es sich um Spaß, Hunger, Hygiene und Schlaf, die alle durch verschiedene Aktionen erfüllt werden können.
 
 * Spaß: Freunde treffen, lernen/Erfahrung sammeln, sinkt wenn zu lange nicht am Standort TH gewesen
-* Hunger: Mensa-Event
-* Körperliches Wohlbefinden: 
+* Hunger: Mensa-Event, Schritt-Event
+* Hygiene: WC-Event, Schritt-Event
 * Schlaf: bei Müdigkeit das Licht ausschalten, damit das Unimon schlafen kann
 
 Durch die Verwendung von GPS und Standortermittlung können die Unimon zweier User, die sich in unmittelbarer Nähe von einander befinden, sich treffen und Geschenke austauschen.
 
 Das Sammeln von Erfahrung und das Leveln von Unimon wird durch das Besuchen von Kursen ermöglicht. Das Unimon besucht verschiedene Kurse und muss dabei Fragen richtig beantworten um Erfahrung zu sammeln. User können eigene Fragen mit Antworten einreichen, um diese zur App hinzuzufügen und den Fragenpool stets zu erweitern.
 
-Durch Standort-Events an der TH Köln Campus Gummersbach werden außerdem zusätzliche Effekte/Gimmicks ermöglicht. Befindet sich das Unimon am Standort der Bibliothek erhält es beim Lernen doppelte Erfahrungspunkte. Am Standort Mensa hingegen kann das Unimon einmal täglich einen Nachtisch essen.
+Durch Standort-Events an der TH Köln Campus Gummersbach werden außerdem zusätzliche Effekte/Gimmicks ermöglicht. Befindet sich das Unimon am Standort der Bibliothek erhält es beim Lernen doppelte Erfahrungspunkte. Am Standort Mensa hingegen kann das Unimon einmal täglich einen Nachtisch essen. Der Standort WC steigert die Hygiene des Unimon rasch.
 
-Schrittzähler
+Zusätzlich nutzt die Unimon-App einen Schrittzähler. Täglich müssen mind. 1000 Schritte gegangen werden, damit das Unimon genug Strom hat um das Licht wieder anzuschalten. Wird das Tagesziel nicht erreicht kann das Unimon nicht aufwachen und schläft einfach weiter. Werden mehr Schritte als das Tagesziel erreicht erhält das Unimon Boni. Dazu zählen ein Erfahrungspunkte-Boost, der Besuch eines Café/Restaurant und ein Schaumbad.
 
-Überlegung: Karteikarten-Format für Fragen?
 
 <br>
 
