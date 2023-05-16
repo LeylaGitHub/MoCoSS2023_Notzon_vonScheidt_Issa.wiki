@@ -5,6 +5,6 @@ Die App "Unimon" wurde als Projekt für das Fach "Mobile Computing" im Sommersem
 
 | Name | Github-Nutzername | Matrikelnummer |
 |------|-------------------|----------------|
-| Jonas Notzon | JonasNotzon | 11140937 |
+| Jonas Notzon | JonasNotzon / JonasNWolf | 11140937 |
 | Alessa von Scheidt | Alessa-v-Scheidt | 11146472 |
 | Leyla Issa | LeylaGitHub | 11145443 |
