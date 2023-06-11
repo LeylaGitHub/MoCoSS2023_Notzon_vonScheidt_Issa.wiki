@@ -1,3 +1,3 @@
 ## geist_icon
-![geist_icon](https://user-images.githubusercontent.com/92293680/236700876-3da379d1-6552-499e-a32b-f632cd95ebb1.png)
+![geist_icon](https://github.com/LeylaGitHub/MoCoSS2023_Notzon_vonScheidt_Issa/assets/99657214/8135c361-8fdd-4d77-8264-78b48ba4b534)
 
