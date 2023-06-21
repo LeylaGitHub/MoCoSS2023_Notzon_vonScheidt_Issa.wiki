@@ -12,3 +12,7 @@
 
 ## sleep_icon
 ![sleep_icon_x10](https://github.com/LeylaGitHub/MoCoSS2023_Notzon_vonScheidt_Issa/assets/99657214/8acf57b6-717f-4954-a742-08608f09a3d1)
+
+
+## sleep_icon_v2
+![sleep_icon_v2_x10](https://github.com/LeylaGitHub/MoCoSS2023_Notzon_vonScheidt_Issa/assets/99657214/91a40910-a1a6-4959-8a26-fa8001c80954)
